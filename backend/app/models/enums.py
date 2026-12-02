@@ -1,0 +1,21 @@
+import enum
+
+
+class AuctionStatus(str, enum.Enum):
+    ACTIVE = "ACTIVE"
+    CLOSED = "CLOSED"
+    FORCE_CLOSED = "FORCE_CLOSED"
+
+
+class TriggerType(str, enum.Enum):
+    ANY_BID = "ANY_BID"
+    ANY_RANK_CHANGE = "ANY_RANK_CHANGE"
+    L1_RANK_CHANGE = "L1_RANK_CHANGE"
+
+
+class EventType(str, enum.Enum):
+    RFQ_CREATED = "RFQ_CREATED"
+    BID_SUBMITTED = "BID_SUBMITTED"
+    AUCTION_EXTENDED = "AUCTION_EXTENDED"
+    EXTENSION_BLOCKED = "EXTENSION_BLOCKED"
+    STATUS_CHANGED = "STATUS_CHANGED"
